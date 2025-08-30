@@ -1,11 +1,31 @@
 # Java Starter
 
-This repo contains a bunch of starter java pom files and directory structures to help you get started on your java app quickly.
+Plain starter with Jupiter and Hamcrest for unit testing.
 
-## Branches
+The starter app is under `com.starter` please change this for your application.
 
-This repository uses branches for different starters depending on the type of application you wish to write. Here is a table of branch name and the kind of app it is for.
+## POM
 
-| Branch | Used for                                                   |
-| ------ | ---------------------------------------------------------- |
-| plain  | Just plain java with jupiter and hamcrest for unit testing |
+line 6 change `com.starter` to whatever you wish
+line 7 change `starter-app` to whatever you wish
+line 9 change `Starter App` to whatever you wish
+line 58 change to reflect what is on line 6
+line 78 change to reflect what is on line 6
+
+## Commands
+
+## install dependencies
+
+`mvn install`
+
+### Package
+
+`mvn clean package`
+
+### Run
+
+`mvn clean compile exec:java`
+
+### Test
+
+`mvn clean test`
